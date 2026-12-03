@@ -8,7 +8,7 @@ open Lake DSL
 require leanmigrate from ".." / "core"
 
 require leanpostgres from git
-  "https://github.com/paulbutcher/leanpostgres" @ "v0.9.0"
+  "https://github.com/paulbutcher/leanpostgres" @ "v0.10.0"
 
 package leanmigratePostgres where
   version := v!"0.9.0"
