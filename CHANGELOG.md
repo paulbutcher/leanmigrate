@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.9.1] - 2026-12-03
+
+`leanmigratePostgres` moves to leanpostgres 0.10.0, which fixes several crashes and error reports and always uses UTF-8 as the client encoding.
+
 ## [0.9.0] - 2026-11-24
 
 Breaking: `leanmigratePostgres` moves to leanpostgres 0.9.0 and lean-json 0.4.0; consumers that require either directly must move to those releases.

@@ -11,7 +11,7 @@ require leanpostgres from git
   "https://github.com/paulbutcher/leanpostgres" @ "v0.10.0"
 
 package leanmigratePostgres where
-  version := v!"0.9.0"
+  version := v!"0.9.1"
   leanOptions := #[⟨`experimental.module, true⟩, ⟨`warningAsError, true⟩]
 
 @[default_target]
